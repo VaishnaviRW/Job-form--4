@@ -19,7 +19,7 @@ module.exports = function (config) {
       suppressAll: true 
     },
     coverageReporter: {
-      dir: require('path').join(__dirname, './coverage/job_form 1'),
+      dir: require('path').join(__dirname, './coverage/job_form 4'),
       subdir: '.',
       reporters: [
         { type: 'html' },
